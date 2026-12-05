@@ -29,7 +29,7 @@ redirect_from:
 ## Working Papers
 
 [**Job Preferences, Labor Market Power, and Inequality**](/files/jmp.pdf) <br>
-This Version: August 2026
+This Version: May 2026
 
 
 [**Discrete Choice with Generalized Social Interactions**](/files/dcwgsi.pdf) <br>
